@@ -1,0 +1,4 @@
+Research summary
+Four teams tested the prototype.
+Three found the sidebar without prompting.
+Next step: test keyboard navigation.

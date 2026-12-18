@@ -1,0 +1,6 @@
+node_modules
+dist
+data
+review
+drizzle/meta
+package-lock.json

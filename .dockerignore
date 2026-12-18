@@ -1,0 +1,7 @@
+node_modules
+review
+dist
+.git
+data
+*.log
+.env
